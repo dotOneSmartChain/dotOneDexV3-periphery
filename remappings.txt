@@ -1,0 +1,5 @@
+@openzeppelin/=lib/openzeppelin-contracts/
+@DotOneSwap/v3-core/contracts/=lib/dotdexv3.git/src/
+base64-sol/=lib/base64/
+@uniswap/lib/=lib/solidity-lib/
+@Uniswap/v2-core/=lib/v2-core/
