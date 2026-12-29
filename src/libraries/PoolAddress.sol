@@ -3,7 +3,7 @@ pragma solidity >=0.5.0 <0.8.0;
 
 /// @title Provides functions for deriving a pool address from the factory, tokens, and the fee
 library PoolAddress {
-    bytes32 internal constant POOL_INIT_CODE_HASH = 0x8405bce3e77857ac32fae074306513bba700801ec389ff9a411134f0cab028cc;
+    bytes32 internal constant POOL_INIT_CODE_HASH = 0x9d9fb8b203175aa26e1f50139d7a4bc721e01814995ae958cbae5a7064ca5957;
 
     /// @notice The identifying key of the pool
     struct PoolKey {
